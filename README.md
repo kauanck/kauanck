@@ -43,8 +43,7 @@ Meu objetivo é evoluir constantemente como desenvolvedor, construir soluções 
 ### 📫 Vamos nos conectar?
 
 - E-mail: kaniigga@gmail.com
-- Celular: (41) 99956-1046
-
+- Linkedln: https://www.linkedin.com/in/kauan-karpovicz-25a828134/
 
 ---
 
