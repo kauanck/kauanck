@@ -42,7 +42,8 @@ Meu objetivo é evoluir constantemente como desenvolvedor, construir soluções 
 
 ### 📫 Vamos nos conectar?
 
-\
+- E-mail: kaniigga@gmail.com
+- Celular: (41) 99956-1046
 
 
 ---
